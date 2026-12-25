@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hey, I'm AstroNode59
 
-<!--
-**AstroNode59/AstroNode59** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Thinking in code. QA engineer.
 
-Here are some ideas to get you started:
+I'm a QA engineer. Probably reading docs. Writing from Detroit United States.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently
+
+- 📍 Around Detroit United States
+- 🔨 Building a data pipeline
+- 📚 Learning R and Bash
+
+## A few things about me
+
+- 📍 Based in Detroit United States
+- 🔭 Currently building a small CLI tool
+
+## Away from the keyboard
+
+- Loves robotics
+- Trying to keep the plants alive
